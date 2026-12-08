@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pehla-kadam-support"
+version = "1.0.0"
+description = "Zero-cost Python workflow for WhatsApp student support intent tagging and policy-grounded reply drafting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+pehla-kadam-triage = "triage_workflow:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
